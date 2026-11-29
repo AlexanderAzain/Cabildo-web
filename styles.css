@@ -1,0 +1,128 @@
+:root {
+  --color-tierra: #a67853;
+  --color-verde-activo: #34c759;
+  --color-boton-oscuro: #240912;
+  --color-gris-caja: #e9e9e9;
+  --color-gris-tarjeta: #f4f4f4;
+  --color-footer: #dcd6d4;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #1f1f1f;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* Enlace activo tipo píldora verde */
+.nav-link.enlace-activo {
+  background-color: var(--color-verde-activo);
+  color: #111 !important;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 0.45rem 1.4rem !important;
+}
+
+/* Encabezado marrón de secciones internas */
+.banner-seccion {
+  background-color: var(--color-tierra);
+  color: #1b1b1b;
+  padding: 2.5rem 0;
+}
+
+.banner-seccion .migas {
+  font-size: 0.85rem;
+  color: #3f2d1f;
+  margin-bottom: 0.75rem;
+}
+
+/* Bloque marrón de Inicio */
+.banner-inicio {
+  background-color: var(--color-tierra);
+  padding: 3rem 0;
+}
+
+/* Cajas grises redondeadas para imágenes y logo */
+.caja-media {
+  background-color: var(--color-gris-caja);
+  border-radius: 36px;
+  min-height: 270px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+/* Tarjetas de Artesanías */
+.tarjeta-artesania {
+  background-color: var(--color-gris-tarjeta);
+  border-radius: 12px;
+  padding: 1.5rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tarjeta-artesania .caja-media {
+  min-height: 180px;
+  border-radius: 28px;
+}
+
+/* Recuadro Hablemos en Contacto */
+.caja-hablemos {
+  background-color: var(--color-gris-tarjeta);
+  border-radius: 36px;
+  padding: 2rem;
+}
+
+/* Campos redondeados del formulario */
+.input-redondo {
+  border-radius: 999px;
+  padding: 0.65rem 1.25rem;
+  border: 1px solid #d5d5d5;
+}
+
+.textarea-redondo {
+  border-radius: 28px;
+  padding: 0.85rem 1.25rem;
+  border: 1px solid #d5d5d5;
+}
+
+/* Botones oscuros redondeados */
+.btn-oscuro {
+  background-color: var(--color-boton-oscuro);
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.7rem 2rem;
+  border: none;
+  font-weight: 500;
+  text-align: left;
+  transition: background-color 0.2s ease;
+}
+
+.btn-oscuro:hover {
+  background-color: #3d1120;
+  color: #fff;
+}
+
+/* Bloque Cuidamos tu información */
+.franja-privacidad {
+  background-color: #f8f8f8;
+  padding: 2rem 0;
+}
+
+/* Pie de página */
+.pie-comunidad {
+  background-color: var(--color-footer);
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+}
