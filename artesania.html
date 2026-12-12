@@ -3,85 +3,91 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Artesanías — Cabildo Indígena</title>
+  <title>Territorio y Memoria | Artesanías</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <nav class="navbar navbar-expand-lg bg-white py-3 border-bottom">
+  <nav class="navbar navbar-expand-lg navbar-light navbar-territorio fixed-top">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="index.html">Territorio y Memoria</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+      <a class="navbar-brand" href="index.html">Territorio y Memoria</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse" id="menuNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
-          <li class="nav-item"><a class="nav-link text-dark" href="index.html">Inicio</a></li>
-          <li class="nav-item"><a class="nav-link text-dark" href="historia.html">Historia</a></li>
-          <li class="nav-item"><a class="nav-link text-dark" href="noticias.html">Noticias</a></li>
-          <li class="nav-item"><a class="nav-link text-dark" href="eventos.html">Eventos</a></li>
-          <li class="nav-item"><a class="nav-link enlace-activo" href="artesania.html">Artesanías</a></li>
-          <li class="nav-item"><a class="nav-link text-dark" href="contacto.html">Contacto</a></li>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="historia.html">Historia</a></li>
+          <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+          <li class="nav-item"><a class="nav-link" href="eventos.html">Eventos</a></li>
+          <li class="nav-item"><a class="nav-link active" href="artesania.html">Artesanías</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
         </ul>
       </div>
     </div>
   </nav>
 
-  <header class="banner-seccion">
+  <header class="franja-tierra">
     <div class="container">
-      <div class="migas">Inicio / Artesanías</div>
-      <h1 class="fw-bold mb-2">Emprendimiento y artesanías</h1>
-      <p class="mb-0">Destaca los saberes y creaciones de la comunidad, como los tejidos y la labor de las redes de tejedoras, 
-        la cestería en fibras, la gastronomía andina y las iniciativas de turismo o emprendimiento local.</p>
+      <p class="miga-pan"><a href="index.html">Inicio</a> / Artesanías</p>
+      <h1 class="hero-titulo display-6 mb-2">Emprendimiento y artesanías</h1>
+      <p class="mb-0">
+        Destaca los saberes y creaciones de la comunidad, como los tejidos, la cestería, la gastronomía local y los emprendimientos comunitarios.
+      </p>
     </div>
   </header>
 
-  <main class="container py-5">
+  <main class="container my-5">
     <div class="row g-4">
-      <div class="col-md-4">
-        <div class="tarjeta-artesania">
-          <div>
-            <div class="caja-media mb-3">Foto</div>
-            <h2 class="h5 fw-bold">Actualización de información familiar y comunitaria:</h2>
-            <p class="small mb-1">Resonsable: Maria</p>
-            <p class="small mb-4">Convocatoria a las familias del resguardo para mantener 
-                al día su registro comunitario y facilitar la articulación de programas sociales, educativos y de salud.</p>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card tarjeta-comunidad h-100 d-flex flex-column p-3">
+          <div class="caja-visual caja-visual-card">
+            <img src="img/artesania-1.jpg" alt="anexar foto" class="img-cabildo" />
           </div>
-          <a href="#" class="btn btn-oscuro w-100">seguir leyendo</a>
+          <div class="card-body d-flex flex-column p-2">
+            <h2 class="h5 fw-bold">Tejidos y telar comunitario</h2>
+            <p class="small text-secondary mb-2"><strong>Responsable:</strong> María</p>
+            <p class="card-text text-secondary mb-0">
+              Piezas elaboradas a mano por redes de tejedoras que preservan diseños tradicionales y trabajo familiar.
+            </p>
+          </div>
         </div>
       </div>
-
-      <div class="col-md-4">
-        <div class="tarjeta-artesania">
-          <div>
-            <div class="caja-media mb-3">Foto</div>
-            <h2 class="h5 fw-bold">Cuidado del territorio y fuentes de agua:</h2>
-            <p class="small mb-1">Responsable: Andres</p>
-            <p class="small mb-4">Jornadas y acuerdos comunitarios 
-                orientados a proteger los páramos, nacimientos de agua y espacios comunes del entorno de Ipiales.</p>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card tarjeta-comunidad h-100 d-flex flex-column p-3">
+          <div class="caja-visual caja-visual-card">
+            <img src="img/artesania-2.jpg" alt="anexar foto" class="img-cabildo" />
           </div>
-          <a href="contacto.html" class="btn btn-oscuro w-100">Consultar</a>
+          <div class="card-body d-flex flex-column p-2">
+            <h2 class="h5 fw-bold">Cestería y fibras naturales</h2>
+            <p class="small text-secondary mb-2"><strong>Responsable:</strong> Andrés</p>
+            <p class="card-text text-secondary mb-0">
+              Canastos y objetos utilitarios creados con fibras locales y técnicas transmitidas entre generaciones.
+            </p>
+          </div>
         </div>
       </div>
-
-      <div class="col-md-4">
-        <div class="tarjeta-artesania">
-          <div>
-            <div class="caja-media mb-3">Foto</div>
-            <h2 class="h5 fw-bold">Espacios de formación y memoria cultural</h2>
-            <p class="small mb-1">Responsable: Carlos</p>
-            <p class="small mb-4">Invitación a niños, jóvenes y adultos
-                 a participar en talleres sobre historia local, tradiciones y fortalecimiento de la identidad.</p>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card tarjeta-comunidad h-100 d-flex flex-column p-3">
+          <div class="caja-visual caja-visual-card">
+            <img src="img/artesania-3.jpg" alt="anexar foto" class="img-cabildo" />
           </div>
-          <a href="contacto.html" class="btn btn-oscuro w-100">Consultar</a>
+          <div class="card-body d-flex flex-column p-2">
+            <h2 class="h5 fw-bold">Gastronomía y saberes locales</h2>
+            <p class="small text-secondary mb-2"><strong>Responsable:</strong> Carlos</p>
+            <p class="card-text text-secondary mb-0">
+              Preparaciones y productos artesanales que promueven la identidad cultural y el apoyo a las familias.
+            </p>
+          </div>
         </div>
       </div>
     </div>
   </main>
 
-  <footer class="pie-comunidad">
-    <div class="container fw-semibold">
-      Territorio y Memoria
+  <footer class="footer-territorio">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <span class="fw-bold">Territorio y Memoria</span>
+      <a href="contacto.html" class="small text-dark">Consultar por artesanías</a>
     </div>
   </footer>
 

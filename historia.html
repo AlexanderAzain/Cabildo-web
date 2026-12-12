@@ -3,60 +3,68 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Historia — Cabildo Indígena</title>
+  <title>Territorio y Memoria | Historia</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <nav class="navbar navbar-expand-lg bg-white py-3 border-bottom">
+  <nav class="navbar navbar-expand-lg navbar-light navbar-territorio fixed-top">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="index.html">Territorio y Memoria</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+      <a class="navbar-brand" href="index.html">Territorio y Memoria</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse" id="menuNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
-          <li class="nav-item"><a class="nav-link text-dark" href="index.html">Inicio</a></li>
-          <li class="nav-item"><a class="nav-link enlace-activo" href="historia.html">Historia</a></li>
-          <li class="nav-item"><a class="nav-link text-dark" href="noticias.html">Noticias</a></li>
-          <li class="nav-item"><a class="nav-link text-dark" href="eventos.html">Eventos</a></li>
-          <li class="nav-item"><a class="nav-link text-dark" href="artesania.html">Artesanías</a></li>
-          <li class="nav-item"><a class="nav-link text-dark" href="contacto.html">Contacto</a></li>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="historia.html">Historia</a></li>
+          <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+          <li class="nav-item"><a class="nav-link" href="eventos.html">Eventos</a></li>
+          <li class="nav-item"><a class="nav-link" href="artesania.html">Artesanías</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
         </ul>
       </div>
     </div>
   </nav>
 
-  <header class="banner-seccion">
+  <header class="franja-tierra">
     <div class="container">
-      <div class="migas">Inicio / Historia</div>
-      <h1 class="fw-bold mb-2">Historia de la comunidad</h1>
-      <p class="mb-0">los pueblos y resguardos indígenas han sostenido históricamente procesos de defensa
-         del territorio, fortalecimiento de la identidad y gobierno propio a través de sus cabildos y autoridades tradicionales.</p>
+      <p class="miga-pan"><a href="index.html">Inicio</a> / Historia</p>
+      <h1 class="hero-titulo display-6 mb-2">Historia de la comunidad</h1>
+      <p class="mb-0">
+        Los pueblos y comunidades han sostenido históricamente procesos de defensa del territorio, fortalecimiento de la identidad y organización propia a través de sus cabildos y autoridades.
+      </p>
     </div>
   </header>
 
-  <main class="container py-5">
+  <main class="container my-5">
     <div class="row align-items-center g-4">
-      <div class="col-md-5">
-        <h3 class="h5 fw-bold">Mision</h3>
-        <p class="mb-4">Misión: Acompañar y fortalecer el bienestar de las familias de la comunidad mediante la defensa del territorio,
-             la preservación cultural, la participación colectiva y el impulso a iniciativas comunitarias.</p>
-        <h3 class="h5 fw-bold">Visión</h3>
-        <p class="mb-0">Consolidar un espacio organizativo sólido, participativo y respetuoso de la cosmovisión y 
-            el entorno natural, donde las nuevas generaciones mantengan viva su identidad</p>
+      <div class="col-12 col-lg-5">
+        <section class="mb-4">
+          <h2 class="h4 fw-bold mb-2">Misión</h2>
+          <p class="text-secondary mb-0">
+            Acompañar y fortalecer el bienestar de las familias de la comunidad mediante la defensa del territorio, la preservación cultural, la participación colectiva y el impulso a iniciativas comunitarias.
+          </p>
+        </section>
+        <section>
+          <h2 class="h4 fw-bold mb-2">Visión</h2>
+          <p class="text-secondary mb-0">
+            Consolidar un espacio organizativo sólido, participativo y respetuoso de la memoria y el entorno natural, donde las nuevas generaciones mantengan viva su identidad.
+          </p>
+        </section>
       </div>
-      <div class="col-md-7">
-        <div class="caja-media" style="min-height: 300px;">
-          imagen referente a la historia
+      <div class="col-12 col-lg-7">
+        <div class="caja-visual caja-visual-alta">
+          <img src="img/historia.jpg" alt="anexar foto" class="img-cabildo" />
         </div>
       </div>
     </div>
   </main>
 
-  <footer class="pie-comunidad">
-    <div class="container fw-semibold">
-      Territorio y Memoria
+  <footer class="footer-territorio">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <span class="fw-bold">Territorio y Memoria</span>
+      <a href="index.html" class="small text-dark">Volver al inicio</a>
     </div>
   </footer>
 
